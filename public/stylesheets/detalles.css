@@ -1,0 +1,66 @@
+.seccion-detalle {
+  text-align: center;
+}
+
+.detalle-encabezado {
+  margin-bottom: 24px;
+}
+
+.detalle-nombre {
+  margin: 12px 0 4px;
+  font-size: 32px;
+}
+
+.detalle-numero {
+  margin: 0 0 8px;
+  color: #777;
+}
+
+.detalle-tipos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.detalle-contenido {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+}
+
+.detalle-imagen {
+  max-width: 400px;
+  max-height: 400px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.detalle-descripcion {
+  max-width: 720px;
+  text-align: left;
+  line-height: 1.6;
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.detalle-descripcion p {
+  margin-top: 0;
+}
+
+.detalle-volver {
+  margin-top: 32px;
+  text-align: center;
+}
+
+.detalle-volver a {
+  color: #0645ad;
+  text-decoration: underline;
+}
+
+

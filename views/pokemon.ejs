@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+<body>
+  <header class="cabecera">
+    <div class="cabecera-superpuesta">
+      <div class="cabecera-contenido">
+        <h1 class="cabecera-titulo">PokéDex</h1>
+        <p class="cabecera-subtitulo">Enciclopedia Pokémon Completa</p>
+      </div>
+    </div>
+    <nav class="navegacion-tipos">
+      <ul>
+        <li>
+          <a href="/">Todos</a>
+        </li>
+        <% tipos.forEach(function(tipo) { %>
+          <li>
+            <a href="/tipo/<%= encodeURIComponent(tipo) %>"><%= tipo %></a>
+          </li>
+        <% }); %>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="principal principal-detalle">
+    <section class="seccion seccion-detalle">
+      <div class="detalle-encabezado">
+        <h2 class="detalle-nombre"><%= pokemon.nombre %></h2>
+        <p class="detalle-numero"><%= pokemon.numero %></p>
+        <div class="detalle-tipos">
+          <% pokemon.tipo.forEach(function(t) { %>
+            <span class="etiqueta-tipo"><%= t %></span>
+          <% }); %>
+        </div>
+      </div>
+
+      <div class="detalle-contenido">
+        <div class="detalle-imagen">
+          <img src="<%= pokemon.imagen %>" alt="<%= pokemon.nombre %>" />
+        </div>
+        <article class="detalle-descripcion">
+          <%- pokemon.descripcion %>
+        </article>
+      </div>
+
+      <div class="detalle-volver">
+        <a href="/">Volver a la PokéDex</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>Diseño de interfaces web © 2025 - Alejandro Gálvez</p>
+  </footer>
+</body>
+</html>
